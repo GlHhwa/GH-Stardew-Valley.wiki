@@ -15,3 +15,13 @@ New options will continue to be updated.
 [CP Male body type](https://blog.naver.com/codnjsdl8235/222314151485) / [CP Female body type](https://blog.naver.com/codnjsdl8235/222314151470)
 
 [XNB Male body type](https://blog.naver.com/codnjsdl8235/222247702579) / [XNB Female body type](https://blog.naver.com/codnjsdl8235/222238460976)
+
+## Custom NPC
+
+Add a new NPC to Stardew Valley.
+
+[Witches Vella and Oliver](https://blog.naver.com/codnjsdl8235/222030434130)
+Two NPCs will be added to the Secret Forest.
+
+[Grim Reaper 0 (Zero)](https://blog.naver.com/codnjsdl8235/222587589008)
+A crow in the forest guides you to a new place.
