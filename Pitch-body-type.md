@@ -5,4 +5,5 @@ Currently, it supports various types of men and women's bodies, eyes, ears, shoe
 New options will continue to be updated.
 
 [CP Male body type](https://blog.naver.com/codnjsdl8235/222314151485) / [CP Female body type](https://blog.naver.com/codnjsdl8235/222314151470)
+
 [XNB Male body type](https://blog.naver.com/codnjsdl8235/222247702579) / [XNB Female body type](https://blog.naver.com/codnjsdl8235/222238460976)
