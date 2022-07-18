@@ -23,7 +23,6 @@ Add a new NPC to Stardew Valley.
 Currently, only Korean translation is supported.
 
 
-
 [Witches Vella and Oliver](https://blog.naver.com/codnjsdl8235/222030434130)
 
 Two NPCs are added to the Secret Forest.
