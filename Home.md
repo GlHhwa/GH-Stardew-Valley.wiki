@@ -21,7 +21,9 @@ New options will continue to be updated.
 Add a new NPC to Stardew Valley.
 
 [Witches Vella and Oliver](https://blog.naver.com/codnjsdl8235/222030434130)
-Two NPCs will be added to the Secret Forest.
+
+Two NPCs are added to the Secret Forest.
 
 [Grim Reaper 0 (Zero)](https://blog.naver.com/codnjsdl8235/222587589008)
+
 A crow in the forest guides you to a new place.
