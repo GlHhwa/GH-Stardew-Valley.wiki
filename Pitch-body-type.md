@@ -1,4 +1,4 @@
-Pitch body type is a mode that allows you to easily apply various body type options using [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915) mode, and you can also apply it in various ways using merge as an xnb file.
+## Pitch body type is a mode that allows you to easily apply various body type options using [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915) mode, and you can also apply it in various ways using merge as an xnb file.
 
 Currently, it supports various types of men and women's bodies, eyes, ears, shoes, sleeves, and swimsuits.
 
