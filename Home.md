@@ -2,7 +2,7 @@ Welcome to the GH-Stardew-Valley wiki!
 
 Both my mode and retexture are distributed only on [Naver blog](https://blog.naver.com/codnjsdl8235).
 
-# Pitch body type
+## Pitch body type
 
 
 Pitch body type is a mode that allows you to easily apply various body type options using [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915) mode, and you can also apply it in various ways using merge as an xnb file.
