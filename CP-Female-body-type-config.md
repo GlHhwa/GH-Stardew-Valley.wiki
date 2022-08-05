@@ -1,4 +1,3 @@
-# Female body type config
 
 > ### Before you set the mode...
 
