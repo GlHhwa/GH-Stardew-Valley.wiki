@@ -60,11 +60,11 @@ Set to 'true' to allow you to specify seasonal different sleeves.
 
 > ### Season Sleeve
 
-**S, SS, OffS, OneOffS, OneOffLS, OneOffOS, LS, OS**
+**S, SS, OffS, OneOffS, OneOffLS, OneOffOS, LS, OS, ShirtOS**
 
 You can specify different sleeves for each spring, summer, fall, and winter.
 
-'S' means sleeveless, 'SS' means short sleeves, 'LS' means long sleeves, 'OS' means overfit long sleeves,'OffS' means off-shoulder, 'One OffS' means one off-shoulder short sleeves, 'One OffLS' means one off-shoulder long sleeves, and 'One Off-OS' means one off-shoulder overfit long sleeves.
+'S' means sleeveless, 'SS' means short sleeves, 'LS' means long sleeves, 'OS' means overfit long sleeves,'OffS' means off-shoulder, 'One OffS' means one off-shoulder short sleeves, 'One OffLS' means one off-shoulder long sleeves, and 'One Off-OS' means one off-shoulder overfit long sleeves, 'ShirtOS' is an overfit sleeve that feels like a shirt.
 
 
 > ### Horse Wings Sleeve
@@ -80,9 +80,9 @@ You only need to set this option if you change the horse to a wing.
 
 You can specify different sleeves for each spring, summer, fall, and winter.
 
-**HW_S, HW_SS, HW_OffS, HW_OneOffS, HW_OneOffLS, HW_OneOffOS, HW_LS, HW_OS**
+**HW_S, HW_SS, HW_OffS, HW_OneOffS, HW_OneOffLS, HW_OneOffOS, HW_LS, HW_OS, HW_ShirtOS**
 
-'HW' is an abbreviation for 'Horse Wings', 'S' means sleeveless, 'SS' means short sleeves, 'LS' means long sleeves, 'OS' means overfit long sleeves,'OffS' means off-shoulder, 'One OffS' means one off-shoulder short sleeves, 'One OffLS' means one off-shoulder long sleeves, and 'One Off-OS' means one off-shoulder overfit long sleeves.
+'HW' is an abbreviation for 'Horse Wings', 'S' means sleeveless, 'SS' means short sleeves, 'LS' means long sleeves, 'OS' means overfit long sleeves,'OffS' means off-shoulder, 'One OffS' means one off-shoulder short sleeves, 'One OffLS' means one off-shoulder long sleeves, and 'One Off-OS' means one off-shoulder overfit long sleeves, 'ShirtOS' is an overfit sleeve that feels like a shirt.
 
 For example, 'HW_OneOffLS' means changing the sleeves of a player farmer using retek, who turns horses into wings, to an off-shoulder on one side and a long sleeve on the other.
 
