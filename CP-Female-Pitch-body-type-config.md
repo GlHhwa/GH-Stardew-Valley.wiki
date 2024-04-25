@@ -11,6 +11,8 @@ and if you select a short body type, download the **GH's pitch tall body type (f
 
 Please check the detailed setting method below.
 
+[Update Reminder] The color of the pitch body is different from the color of the vanilla body. So far, there have been errors in which the color of the sleeves does not change properly when changing the retail options, or errors in which the color change function of the shoes in FS mode does not work properly. To solve this problem, in the latest version of the mode, which was updated to SDV 1.6 version, the color of the sleeves and shoes was changed to vanilla color. So, please note that the old version's mode file and the latest version's mode file are not compatible.
+
 
 > ### Body
 
@@ -141,13 +143,15 @@ If you set it to 'true', you can put your shoes on the farmer. The default setti
 
 > ### Shoes Type
 
-**S_Socks, S_LS, S_Shoes, S_SS, S_SLS, S_Sandals, S_LB, S_MB, S_MBLS, C_Socks, C_LS, C_Shoes, C_SS, C_SLS, C_Sandals, C_LB, C_MB, C_MBLS**
+**S_Socks, S_LS, S_Shoes, S_SS, S_SLS, S_Sandals, S_LB, S_MB, S_MBLS, S_FB, C_Socks, C_LS, C_Shoes, C_SS, C_SLS, C_Sandals, C_LB, C_MB, C_MBLS**
 
 If 'S' is added to the name of the shoe, it means shoes for a slim body, and if 'C' is added, it means shoes for a chubby body.
 
-'Socks' is socks, 'LS' is shoes, 'SS' is shoes and socks, 'Sands' is shoes and socks, 'Sands' is sandals, 'LB' is long boots, 'MB' is middle boots, and 'MBLS' is middle boots and long socks.
+'Socks' is socks, 'LS' is shoes, 'SS' is shoes and socks, 'Sands' is shoes and socks, 'Sands' is sandals, 'LB' is long boots, 'MB' is middle boots, 'FB' is fancy boots and 'MBLS' is middle boots and long socks.
 
 For example, if you choose 'S_SLS', a slim farmer can wear shoes and long socks.
+
+[Update Reminder] Flamboyant boots are only applicable to the latest version of the newly updated mode in line with the SDV 1.6 version update.
 
 
 > ### Horse Wings Shoes
@@ -163,11 +167,13 @@ If you set it to 'true', you can put your shoes on the farmer. The default setti
 
 > ### Horse Wings Shoes Type
 
-**HWS_Socks, HWS_LS, HWS_Shoes, HWS_SS, HWS_SLS, HWS_Sandals, HWS_LB, HWS_MB, HWS_MBLS, HWC_Socks, HWC_LS, HWC_Shoes, HWC_SS, HWC_SLS, HWC_Sandals, HWC_LB, HWC_MB, HWC_MBLS**
+**HWS_Socks, HWS_LS, HWS_Shoes, HWS_SS, HWS_SLS, HWS_Sandals, HWS_LB, HWS_MB, HWS_MBLS, HWS_FB, HWC_Socks, HWC_LS, HWC_Shoes, HWC_SS, HWC_SLS, HWC_Sandals, HWC_LB, HWC_MB, HWC_MBLS**
 
 'HW' is an abbreviation for 'Horse Wings', which means shoes for slim body when 'S' is attached to the name of the shoe, and shoes for chubby body when 'C' is attached.
 
-'Socks' is socks, 'LS' is shoes, 'SS' is shoes and socks, 'Sands' is shoes and socks, 'Sands' is sandals, 'LB' is long boots, 'MB' is middle boots, and 'MBLS' is middle boots and long socks.
+'Socks' is socks, 'LS' is shoes, 'SS' is shoes and socks, 'Sands' is shoes and socks, 'Sands' is sandals, 'LB' is long boots, 'MB' is middle boots, 'FB' is fancy boots and 'MBLS' is middle boots and long socks.
+
+[Update Reminder] Flamboyant boots are only applicable to the latest version of the newly updated mode in line with the SDV 1.6 version update.
 
 
 > ### Bath Clothes Type
