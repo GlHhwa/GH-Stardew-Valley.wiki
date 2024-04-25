@@ -225,4 +225,4 @@ The preview image is written in my native language, Korean.
 
 It might be uncomfortable to see because it's in Korean, but please understand.
 
-[![]https://postfiles.pstatic.net/MjAyNDA0MjVfMzEg/MDAxNzE0MDQwMjYyOTgw.0W3TavW52Jtb6Y4ysKEUVCskvbVI5tWAN1BXWP_X2o0g.CYmEGqD0KBHLIhbfikt4cXzKZgT6TLkDvEmUJQ6cfGcg.PNG/%EC%97%AC%EC%84%B1_%EC%B2%B4%ED%98%95_%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0__%EC%84%A4%EC%A0%95.png?type=w773
+![](https://postfiles.pstatic.net/MjAyNDA0MjVfMzEg/MDAxNzE0MDQwMjYyOTgw.0W3TavW52Jtb6Y4ysKEUVCskvbVI5tWAN1BXWP_X2o0g.CYmEGqD0KBHLIhbfikt4cXzKZgT6TLkDvEmUJQ6cfGcg.PNG/%EC%97%AC%EC%84%B1_%EC%B2%B4%ED%98%95_%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0__%EC%84%A4%EC%A0%95.png?type=w773)
