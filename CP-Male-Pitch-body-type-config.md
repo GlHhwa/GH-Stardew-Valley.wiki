@@ -11,6 +11,8 @@ and if you select a short body type, download the **GH's pitch tall body type (m
 
 Please check the detailed setting method below.
 
+[Update Reminder] The color of the pitch body is different from the color of the vanilla body. So far, there have been errors in which the color of the sleeves does not change properly when changing the retail options, or errors in which the color change function of the shoes in FS mode does not work properly. To solve this problem, in the latest version of the mode, which was updated to SDV 1.6 version, the color of the sleeves and shoes was changed to vanilla color. So, please note that the old version's mode file and the latest version's mode file are not compatible.
+
 > ### Body
 
 It must be set to 'true' to change to peach body type.
